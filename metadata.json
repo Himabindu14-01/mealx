@@ -1,0 +1,8 @@
+{
+  "name": "MealX",
+  "description": "A pilot-ready food rescue platform connecting verified donors with NGOs. Features strict food safety checks, verification workflows, and timestamped handovers.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
